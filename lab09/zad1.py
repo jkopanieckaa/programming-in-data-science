@@ -17,6 +17,7 @@ def wycena_paczki(waga, priorytet = False):
 
     return cena
 
+
 print(wycena_paczki(23, True))
 print(wycena_paczki(6))
 print(wycena_paczki(2, True))
