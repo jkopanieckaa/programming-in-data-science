@@ -23,5 +23,5 @@ df = pd.DataFrame({
     'nieparzysta': nieparzysta
 }, index = ['w1','w2','w3','w4','w5','w6','w7','w8'])
 
-filtered_df = df[(df['nieparzysta'] == 'True')]
+filtered_df = df[df['nieparzysta'] == 'True']
 print(filtered_df)
